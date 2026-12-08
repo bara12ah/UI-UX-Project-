@@ -1,4 +1,11 @@
-Baraa Sbaih
+Student Name: Baraa Sbaih
+Id: missing 
+Evaluation:
+7/10
+1. heart is not 3d. 
+2. animation is not what requested. 
+3. icons are not svg files.
+
 Recreate the Training 2026 dashboard shown in the attached uiTask.mp4 in one pass. Return a complete standalone index.html with inline HTML, CSS, and vanilla JavaScript. Use CSS Grid on the body and semantic elements for the layout with at most two div elements. Keep the source compact and readable, and embed any visual assets so the page works offline.
 
 Match the dark-red header with a graduation-cap logo, Training 2026 branding,and Arabic, Add content, and Clear content controls.
